@@ -288,3 +288,7 @@ th {
 td {
 	padding: 8px 10px;
 }
+
+tbody tr:hover {
+	background: rgb(191, 191, 191);
+}
